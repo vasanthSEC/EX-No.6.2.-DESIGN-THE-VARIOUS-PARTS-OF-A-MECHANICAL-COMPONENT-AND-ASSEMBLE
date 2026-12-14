@@ -23,23 +23,50 @@ The inserted elements update with changes to the original design
 ### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
-## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+## PROCEDURE
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+### Step 1: Create the Base Sketch
+* Open Autodesk Fusion 360 and create a new design.
+* Select the XY plane and start a 2D sketch.
+* Draw the rectangular base profile for the chair.
+* Apply the required dimensions using the sketch dimension tool.
+* Finish the sketch and save the design.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+### Step 2: Create the Chair Seat
+* Select the rectangular profile of the seat.
+* Use the Extrude command to give it thickness.
+* Set the seat thickness to 6 mm.
+* Check the seat dimensions and position.
+* Complete the operation to create the seat.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+### Step 3: Create the Chair Legs
+* Start a new sketch on the required plane.
+* Draw rectangular profiles for the chair legs.
+* Apply the required leg thickness of 6 mm.
+* Use the Extrude command to create the legs with a height of 40 mm below the seat.
+* Repeat the process to create all four legs.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+### Step 4: Create the Backrest
+* Select the rear portion of the chair seat.
+* Sketch the two vertical backrest supports.
+* Give the backrest a height of 56 mm.
+* Create two horizontal support bars between the vertical supports.
+* Use the Extrude command to give the supports the required thickness.
+
+### Step 5: Apply Dimensions and Finish the Model
+* Check the overall chair dimensions.
+* Set the inner leg spacing to 43 mm.
+* Set the overall side dimension to 64 mm.
+* Apply the required fillets to the upper backrest edges.
+* Check the alignment of all chair components.
+
+### Step 6: Save the Final Design
+* Check the completed 3D chair model.
+* Make sure all four legs and backrest supports are properly connected.
+* Apply a suitable appearance to the chair.
+* Click the Save option and enter a suitable file name.
+* Save the completed chair design in Autodesk Fusion 360.
+```[cite: 1]
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
@@ -48,6 +75,7 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="1091" height="755" alt="image" src="https://github.com/user-attachments/assets/56d71322-d64e-4ca8-aba1-c85908e4b777" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
