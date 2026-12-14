@@ -67,4 +67,14 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 * Click the Save option and enter a suitable file name.
 * Save the completed chair design in Autodesk Fusion 360.
 ```[cite: 1]
+### Note: 
+If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
+## INPUT: 
+![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+
+## OUTPUT:
+<img width="1091" height="755" alt="image" src="https://github.com/user-attachments/assets/56d71322-d64e-4ca8-aba1-c85908e4b777" />
+
+## RESULT:
+Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
