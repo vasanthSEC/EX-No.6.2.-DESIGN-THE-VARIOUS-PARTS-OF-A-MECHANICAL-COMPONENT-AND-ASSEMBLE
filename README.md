@@ -23,6 +23,43 @@ The inserted elements update with changes to the original design
 ### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
+## PROCEDURE
+
+### Step 1: Create the Base Sketch
+* Open Autodesk Fusion 360 and create a new design.
+* Select the XY plane and start a 2D sketch.
+* Draw the rectangular base profile for the chair.
+* Apply the required dimensions using the sketch dimension tool.
+* Finish the sketch and save the design.
+
+### Step 2: Create the Chair Seat
+* Select the rectangular profile of the seat.
+* Use the Extrude command to give it thickness.
+* Set the seat thickness to 6 mm.
+* Check the seat dimensions and position.
+* Complete the operation to create the seat.
+
+### Step 3: Create the Chair Legs
+* Start a new sketch on the required plane.
+* Draw rectangular profiles for the chair legs.
+* Apply the required leg thickness of 6 mm.
+* Use the Extrude command to create the legs with a height of 40 mm below the seat.
+* Repeat the process to create all four legs.
+
+### Step 4: Create the Backrest
+* Select the rear portion of the chair seat.
+* Sketch the two vertical backrest supports.
+* Give the backrest a height of 56 mm.
+* Create two horizontal support bars between the vertical supports.
+* Use the Extrude command to give the supports the required thickness.
+
+### Step 5: Apply Dimensions and Finish the Model
+* Check the overall chair dimensions.
+* Set the inner leg spacing to 43 mm.
+* Set the overall side dimension to 64 mm.
+* Apply the required fillets to the upper backrest edges.
+* Check the alignment of all chair components.
+
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
